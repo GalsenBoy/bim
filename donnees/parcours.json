@@ -1,0 +1,66 @@
+{
+  "_aide": "Parcours de la section « Par où commencer ». Chaque étape cite l'id d'un bouton de boutons.json et une phrase qui explique pourquoi l'utiliser à ce moment-là.",
+  "parcours": [
+    {
+      "id": "plans",
+      "metier": "Dessinateur · projeteur",
+      "titre": "Du modèle aux feuilles imprimées",
+      "intro": "Produire un jeu de plans complet sans enchaîner les tâches répétitives à la main.",
+      "etapes": [
+        ["CreerFeuilles", "Crée toutes les feuilles d'un coup depuis la liste des livrables (CSV ou Excel)."],
+        ["DupliquerVues", "Décline les vues en série, avec nommage, gabarit et dossier, ou recopie un plan sur d'autres niveaux."],
+        ["PlacerVues", "Pose les vues restantes sur leurs feuilles, rangées en grille."],
+        ["EtiquetageAuto", "Étiquette les réseaux de la vue comme sur un plan d'exécution, sans chevauchement."],
+        ["EtiquettesEchelle", "Passe chaque étiquette dans la variante qui correspond à l'échelle de sa vue."],
+        ["Imprimer", "Sort les PDF et DWG au format du cartouche, nommés selon la convention du projet."]
+      ]
+    },
+    {
+      "id": "cvc",
+      "metier": "Projeteur CVC-PLB",
+      "titre": "Dimensionner et justifier un réseau",
+      "intro": "Des locaux de l'architecte jusqu'aux notes de calcul, sans quitter Revit.",
+      "etapes": [
+        ["EspacesDepuisPieces", "Recrée les espaces MEP à partir des pièces de la maquette architecte liée."],
+        ["DimGaines", "Propose les sections de gaines par équifriction, à valider avant écriture."],
+        ["DimTuyaux", "Propose le plus petit DN qui respecte J max et v max."],
+        ["ControleMaquette", "Repère discontinuités, sens de flux, vitesses et débits nuls."],
+        ["BilanAeraulique", "Vérifie l'équilibre soufflage / reprise de chaque CTA."],
+        ["PdcAeraulique", "Calcule le tronçon le plus défavorisé et produit la note NC04."],
+        ["PdcHydraulique", "Calcule le circuit le plus défavorisé et la HMT : note NC05."],
+        ["Calorifuge", "Pose le calorifuge selon le système et le DN."]
+      ]
+    },
+    {
+      "id": "bim",
+      "metier": "BIM manager · référent maquette",
+      "titre": "Structurer, contrôler et alléger la maquette",
+      "intro": "Mettre la maquette en conformité avec la charte, la viser, puis la livrer propre.",
+      "etapes": [
+        ["CharteProjet", "Fixe la charte : sous-projets, paramètre de lot, règles d'audit."],
+        ["RangerSousProjets", "Range chaque élément dans le bon sous-projet, avec revue avant déplacement."],
+        ["ParametreLot", "Renseigne le lot de chaque élément d'après sa famille de réseau."],
+        ["AuditBim", "Vise la maquette en 5 cycles notés et sort le rapport Excel."],
+        ["Avertissements", "Traite les avertissements Revit par sorte, avec corrections sûres."],
+        ["PoidsFamilles", "Trouve ce qui alourdit le fichier, famille par famille."],
+        ["NettoyageMaquette", "Purge sous-projets, gabarits, matériaux et plans de référence inutiles."],
+        ["CodesDepuisExcel", "Remplit les codes demandés par le client pour le DOE."]
+      ]
+    },
+    {
+      "id": "syn",
+      "metier": "Synthésiste MEP",
+      "titre": "Coordonner les lots et intégrer la synthèse",
+      "intro": "Détecter les conflits, poser les réservations et reprendre les corrections de synthèse.",
+      "etapes": [
+        ["DetectionClash", "Lance les tests de conflits entre jeux de sélection, comme dans Navisworks."],
+        ["SuiviClash", "Suit les conflits en direct jusqu'à leur résolution."],
+        ["Reservations", "Pose les réservations dans les éléments structuraux traversés."],
+        ["VisionneusePlan", "Affiche le plan de synthèse à côté de Revit, calé sur la vue."],
+        ["RepriseSynthese", "Importe les corrections faites dans la maquette de synthèse liée."],
+        ["SyntheseTerminaux", "Recale bouches, diffuseurs et appareils sur leur position de synthèse."],
+        ["SuiviSynthese", "Suit l'avancement des reprises jusqu'au statut « Résolue »."]
+      ]
+    }
+  ]
+}

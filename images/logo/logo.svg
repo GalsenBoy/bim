@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 146'><g>
+  <path d="M30 56 V36 Q30 20 46 20 H74 Q90 20 90 36 V56" fill="none" stroke="#E08A00" stroke-width="9" stroke-linecap="round"/>
+  <polygon points="60,28 106,54 60,80 14,54" fill="#3D7CB5"/>
+  <polygon points="14,54 60,80 60,134 14,108" fill="#1F4E78"/>
+  <polygon points="106,54 60,80 60,134 106,108" fill="#163A5A"/>
+  <path d="M14 73 L60 99 L106 73" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="2.6"/>
+  <rect x="52.5" y="90" width="15" height="19" rx="3.5" fill="#E08A00"/>
+  <path d="M24 88 L24 99 L44 110.5" fill="none" stroke="#8FB4D9" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="87" r="3.6" fill="#FFFFFF"/><circle cx="44" cy="111" r="3.6" fill="#FFFFFF"/>
+  <path d="M96 88 L96 99 L76 110.5" fill="none" stroke="#8FB4D9" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="87" r="3.6" fill="#FFFFFF"/><circle cx="76" cy="111" r="3.6" fill="#FFFFFF"/>
+</g><text x='136' y='100' font-family='Segoe UI, Arial, sans-serif' font-size='74' font-weight='700' fill='#1F4E78' letter-spacing='-1'>BIM<tspan fill='#E08A00' font-weight='600'>toolbox</tspan></text></svg>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIMtoolbox · 67 outils pour Revit 2023 à 2027</title>
+<meta name="description" content="BIMtoolbox : 67 outils dans un onglet du ruban Revit (2023 à 2027). Impression, audits de maquette, calculs CVC-plomberie, détection de clash, synthèse MEP. Demande ton code de licence.">
+<meta name="theme-color" content="#0B1120">
+<meta property="og:title" content="BIMtoolbox · 67 outils pour Revit">
+<meta property="og:description" content="Impression, audits, calculs CVC-PLB, clash et synthèse MEP : un onglet de plus dans ton ruban Revit.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/logo/logo.png">
+<link rel="icon" href="images/logo/logo_icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/logo/logo_icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#accueil" aria-label="BIMtoolbox, retour en haut">
+      <img src="images/logo/logo_icone.svg" alt="" width="24" height="29">
+      <span>BIM<b>toolbox</b></span>
+    </a>
+    <nav class="links" id="menu" aria-label="Navigation principale">
+      <a href="#outils">Les outils</a>
+      <a href="#parcours">Par où commencer</a>
+      <a href="#installer">Installer</a>
+      <a href="#licence">Licence</a>
+      <a href="#faq">FAQ</a>
+      <a href="#retours">Retours</a>
+    </nav>
+    <div class="nav-act">
+      <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème" title="Thème clair / sombre">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+      <a class="btn btn-or btn-sm" href="#licence">Demander un accès</a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ============ ACCUEIL ============ -->
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <div class="hero-txt">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Add-in Revit · version <span data-version>1.0.50</span></p>
+      <h1>Les outils BIM qui manquaient à <span class="hl">ton&nbsp;ruban Revit</span></h1>
+      <p class="hero-lead">Impression, audits de maquette, calculs CVC-plomberie, détection de clash, synthèse MEP : <strong data-nb-boutons>67</strong> boutons pensés pour la production, regroupés dans un onglet <b>BIMtoolbox</b>.</p>
+      <div class="cta">
+        <a class="btn btn-or" href="#outils">Voir les boutons</a>
+        <a class="btn btn-ghost" href="#licence">Demander un accès</a>
+        <a class="btn btn-ghost" href="#installer">Comment l'installer</a>
+      </div>
+      <dl class="facts">
+        <div><dt>boutons</dt><dd data-nb-boutons>67</dd></div>
+        <div><dt>panneaux</dt><dd data-nb-panneaux>4</dd></div>
+        <div><dt>versions de Revit</dt><dd>2023–2027</dd></div>
+      </dl>
+    </div>
+
+    <figure class="revit" aria-labelledby="revitCap">
+      <div class="revit-bar" aria-hidden="true">
+        <span class="rv-logo">R</span>
+        <span class="rv-tab">Architecture</span><span class="rv-tab">Structure</span><span class="rv-tab">Systèmes</span><span class="rv-tab">Insérer</span><span class="rv-tab">Annoter</span><span class="rv-tab hide-sm">Analyser</span><span class="rv-tab hide-sm">Vue</span>
+        <span class="rv-tab on">BIMtoolbox</span>
+      </div>
+      <div class="ribbon" id="ribbon" role="list" aria-label="Le ruban BIMtoolbox, par panneau">
+        <p class="loading">Chargement du ruban…</p>
+      </div>
+      <figcaption id="revitCap">Le ruban tel qu'il apparaît dans Revit. <span class="hint-fine">Survole une icône pour lire ce qu'elle fait, clique pour ouvrir sa fiche.</span><span class="hint-coarse">Touche une icône pour ouvrir sa fiche.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PANNEAUX ============ -->
+<section class="band" id="panneaux" aria-labelledby="panneauxT">
+  <div class="wrap">
+    <p class="kicker">01 · Vue d'ensemble</p>
+    <h2 id="panneauxT">Quatre panneaux, quatre métiers</h2>
+    <p class="lead">Les boutons sont rangés comme dans Revit : un panneau par grand type de travail. Choisis celui qui te concerne pour voir ses outils.</p>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<!-- ============ CATALOGUE ============ -->
+<section class="band band-alt" id="outils" aria-labelledby="outilsT">
+  <div class="wrap">
+    <p class="kicker">02 · Catalogue</p>
+    <h2 id="outilsT">Tous les boutons</h2>
+    <p class="lead">Chaque bouton, avec son icône dans Revit et ce qu'il fait. Ouvre une fiche pour lire le détail et voir les outils qui vont avec.</p>
+
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="q" type="search" placeholder="Chercher : clash, étiquette, débit…" aria-label="Chercher un bouton" autocomplete="off">
+        <kbd class="hide-sm" aria-hidden="true">/</kbd>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filtrer par panneau"></div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <noscript><p class="lead">Active JavaScript pour afficher le catalogue des boutons.</p></noscript>
+  </div>
+</section>
+
+<!-- ============ PARCOURS ============ -->
+<section class="band" id="parcours" aria-labelledby="parcoursT">
+  <div class="wrap">
+    <p class="kicker">03 · Par où commencer</p>
+    <h2 id="parcoursT">Un parcours selon ton métier</h2>
+    <p class="lead">67 boutons, c'est beaucoup au premier abord. Voici dans quel ordre les utiliser pour les tâches les plus courantes.</p>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Choisir un métier"></div>
+    <div class="flow" id="flow" role="tabpanel" tabindex="0"></div>
+  </div>
+</section>
+
+<!-- ============ INSTALLER ============ -->
+<section class="band band-alt" id="installer" aria-labelledby="installerT">
+  <div class="wrap">
+    <p class="kicker">04 · Installation</p>
+    <h2 id="installerT">Installé en trois minutes</h2>
+    <p class="lead">L'installateur détecte tout seul les versions de Revit présentes sur le poste et installe l'add-in pour chacune.</p>
+
+    <ol class="steps">
+      <li>
+        <span class="step-n" aria-hidden="true">1</span>
+        <h3>Fermer Revit</h3>
+        <p>Une DLL déjà chargée ne peut pas être remplacée : ferme toutes les fenêtres Revit.</p>
+      </li>
+      <li>
+        <span class="step-n" aria-hidden="true">2</span>
+        <h3>Lancer l'installateur</h3>
+        <p>Double-clique sur <code>INSTALLER.bat</code> dans le dossier du paquet.</p>
+      </li>
+      <li>
+        <span class="step-n" aria-hidden="true">3</span>
+        <h3>Ouvrir Revit</h3>
+        <p>À la question sur le chargement de l'add-in, réponds « Toujours charger ». Colle ton code de licence quand BIMtoolbox le demande (une seule fois) : l'onglet BIMtoolbox apparaît.</p>
+      </li>
+    </ol>
+
+    <div class="compare">
+      <div class="opt opt-rec">
+        <span class="badge">Recommandé</span>
+        <h3>Add-in C#</h3>
+        <ul class="checks">
+          <li>Revit 2023 à 2027, rien d'autre à installer</li>
+          <li><span data-nb-boutons>67</span> boutons</li>
+          <li>Seule version avec Poids des familles, Gabarits de vues, Audit MEP, Paramètres depuis Excel, Zoom sélection et Synchro vues</li>
+        </ul>
+      </div>
+      <div class="opt">
+        <h3>Extension pyRevit</h3>
+        <ul class="checks checks-muted">
+          <li>Nécessite pyRevit déjà installé</li>
+          <li>À n'installer que si tu travailles déjà avec pyRevit</li>
+        </ul>
+      </div>
+    </div>
+    <p class="callout" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3Z"/><path d="M12 10v5M12 18v.01"/></svg><span><strong>Installe l'une ou l'autre, jamais les deux</strong> : sinon chaque panneau apparaît en double.</span></p>
+  </div>
+</section>
+
+<!-- ============ LICENCE ============ -->
+<section class="band" id="licence" aria-labelledby="licenceT">
+  <div class="wrap lic">
+    <div>
+      <p class="kicker">05 · Licence</p>
+      <h2 id="licenceT">Un accès sous licence annuelle</h2>
+      <p class="lead">L'add-in complet (<span data-nb-boutons>67</span> boutons) est distribué avec un code de licence personnel, valable un an à partir de son activation. Remplis le formulaire de demande : tu reçois par e-mail ton code et le lien de téléchargement.</p>
+      <ol class="timeline">
+        <li><strong>Remplis le formulaire</strong> « Accès BIMtoolbox ».</li>
+        <li><strong>Reçois par e-mail</strong> ton code et le lien du paquet.</li>
+        <li><strong>Installe le paquet</strong>, ouvre Revit et colle ton code : il n'est demandé qu'une fois.</li>
+      </ol>
+      <div class="cta">
+        <a class="btn btn-or" href="#" data-lien="demande_acces" target="_blank" rel="noopener">Demander un accès <span class="ext" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="small">Le formulaire s'ouvre dans Google Forms : pas besoin de compte Google.</p>
+    </div>
+    <div class="keycard" role="img" aria-label="Exemple de code de licence : BTBX suivi de quatre groupes de quatre caractères, valable un an, renouvelable sur demande">
+      <div class="keycard-top"><img src="images/logo/logo_icone.svg" alt="" width="22" height="27"><span>Licence BIMtoolbox</span></div>
+      <p class="keycard-lbl">Exemple de code de licence</p>
+      <p class="keycard-code">BTBX-XXXX-XXXX-XXXX-XXXX</p>
+      <div class="keycard-foot"><span>Valable 1 an</span><span>Renouvelable <b>sur demande</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band band-alt" id="faq" aria-labelledby="faqT">
+  <div class="wrap faq-wrap">
+    <div>
+      <p class="kicker">06 · Aide</p>
+      <h2 id="faqT">Questions fréquentes</h2>
+      <p class="lead">Les réponses aux questions qu'on nous pose le plus souvent. Pas trouvé ? <a href="#retours">Écris-nous</a>.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Quelle version installer ?</summary><p>L'add-in C# : il fonctionne seul avec Revit 2023 à 2027 et contient plus de boutons. La version pyRevit n'a d'intérêt que si pyRevit est déjà ton outil de travail.</p></details>
+      <details><summary>Les panneaux apparaissent en double</summary><p>Deux versions sont installées en même temps. Garde l'add-in et retire la version pyRevit avec le <code>DESINSTALLER.bat</code> de son paquet (réponds N à la question posée).</p></details>
+      <details><summary>L'installation dit que Revit est ouvert</summary><p>Ferme toutes les fenêtres Revit, puis relance <code>INSTALLER.bat</code>.</p></details>
+      <details><summary>Ça marche avec Revit LT ?</summary><p>Non. Revit LT n'accepte pas les add-ins : il faut Revit complet.</p></details>
+      <details><summary>Où sont installés les fichiers ? Comment désinstaller ?</summary><p>Dans <code>%APPDATA%\BIMtoolbox_addin\&lt;année&gt;</code>, avec le manifeste <code>BIMtoolbox.addin</code> dans <code>%APPDATA%\Autodesk\Revit\Addins\&lt;année&gt;</code>. Pour tout retirer, Revit fermé : <code>DESINSTALLER.bat</code>.</p></details>
+      <details><summary>Comment fonctionne la licence ?</summary><p>Tu reçois par e-mail un code personnel (BTBX-…), demandé une seule fois à l'ouverture de Revit. Il reste valable un an à partir de son activation, et les mises à jour de l'add-in ne le redemandent pas. Revit te prévient 15 jours avant l'échéance : refais alors une demande via le formulaire pour recevoir un code de renouvellement.</p></details>
+      <details><summary>Comment signaler un bug ?</summary><p>Avec le <a href="#retours">formulaire de retours</a> : choisis le bouton, le type « Bug », et décris ce que tu faisais, le message affiché et ta version de Revit.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEXIQUE ============ -->
+<section class="band" id="lexique" aria-labelledby="lexiqueT">
+  <div class="wrap">
+    <p class="kicker">07 · Lexique</p>
+    <h2 id="lexiqueT">Les sigles des fiches, expliqués</h2>
+    <p class="lead">Les descriptions des boutons emploient le vocabulaire du métier. Voici ce que veulent dire les termes qui reviennent le plus.</p>
+    <dl class="gloss">
+      <div><dt>CVC · PLB · MEP</dt><dd>Chauffage-ventilation-climatisation, plomberie, et l'ensemble des lots techniques du bâtiment (<i lang="en">mechanical, electrical, plumbing</i>).</dd></div>
+      <div><dt>CTA</dt><dd>Centrale de traitement d'air : l'équipement qui souffle et reprend l'air d'un réseau de ventilation.</dd></div>
+      <div><dt>PdC</dt><dd>Perte de charge : pression perdue par frottement dans les gaines ou tuyaux et dans les accessoires (coudes, tés, registres).</dd></div>
+      <div><dt>Équifriction</dt><dd>Méthode de dimensionnement à perte de charge linéaire constante (J, en Pa/m) sur tout le réseau.</dd></div>
+      <div><dt>HMT</dt><dd>Hauteur manométrique totale : la pression que la pompe doit fournir pour le circuit le plus défavorisé, aller et retour.</dd></div>
+      <div><dt>DN</dt><dd>Diamètre nominal d'une canalisation.</dd></div>
+      <div><dt>NC04 · NC05 · NC11</dt><dd>Notes de calcul produites par BIMtoolbox : pertes de charge aérauliques, hydrauliques, et évacuations.</dd></div>
+      <div><dt>DU</dt><dd>Débit unitaire d'un appareil sanitaire, additionné pour dimensionner les évacuations (Q = K √ΣDU).</dd></div>
+      <div><dt>EU · EV · EP</dt><dd>Eaux usées, eaux vannes, eaux pluviales.</dd></div>
+      <div><dt>EF · EC · ECS</dt><dd>Eau froide, eau chaude, eau chaude sanitaire.</dd></div>
+      <div><dt>NGF · Ai / As</dt><dd>Nivellement général de la France (altitude de référence) ; arase inférieure et supérieure d'un réseau.</dd></div>
+      <div><dt>Synthèse · clash</dt><dd>La synthèse coordonne les réseaux de tous les lots dans une maquette commune ; un clash est un conflit géométrique entre deux éléments.</dd></div>
+      <div><dt>Sous-projet</dt><dd>Nom français des <i lang="en">worksets</i> Revit : ils répartissent les éléments d'une maquette partagée.</dd></div>
+      <div><dt>IDS</dt><dd><i lang="en">Information Delivery Specification</i> : règles vérifiables sur les informations attendues dans la maquette.</dd></div>
+      <div><dt>DOE</dt><dd>Dossier des ouvrages exécutés, remis au client en fin de chantier.</dd></div>
+      <div><dt>Gabarit de vue</dt><dd>Ensemble de réglages d'affichage appliqué à plusieurs vues pour qu'elles restent homogènes.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ RETOURS ============ -->
+<section class="band" id="retours" aria-labelledby="retoursT">
+  <div class="wrap">
+    <div class="feedback">
+      <div>
+        <h2 id="retoursT">Ton avis compte</h2>
+        <p>Un bug, une idée, un avis ? Chaque retour est lu. Pour un bug, indique le bouton concerné, ce que tu faisais, le message affiché et ta version de Revit.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn-or" href="#" data-lien="retours" target="_blank" rel="noopener">Envoyer un retour <span class="ext" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#licence">Demander un accès</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTIONS ============ -->
+<section class="band band-alt" id="mentions" aria-labelledby="mentionsT">
+  <div class="wrap faq-wrap">
+    <div>
+      <h2 id="mentionsT">Mentions légales et confidentialité</h2>
+      <p class="lead">Pas de cookie, pas de mesure d'audience.</p>
+    </div>
+    <div class="faq">
+      <details><summary>Éditeur du site</summary><p>Le plugin BIMtoolbox et ce site sont développés par l'équipe BIMtoolbox.</p></details>
+      <details><summary>Hébergement</summary><p>Cloudflare, Inc. (service Cloudflare Pages), 101 Townsend Street, San Francisco, CA 94107, États-Unis.</p></details>
+      <details><summary>Données personnelles (RGPD)</summary><p>Les formulaires de demande d'accès et de retours sont gérés avec Google Forms (Google Ireland Limited). Ils recueillent ton nom, ton e-mail et, si tu les indiques, ton école ou entreprise et tes versions de Revit. Ces données servent uniquement à t'envoyer ton code de licence et le lien de téléchargement, et à répondre à tes retours. Elles ne sont ni vendues, ni cédées, ni utilisées pour de la publicité, et sont conservées le temps de ta licence plus un an. Tu peux demander à y accéder, à les corriger ou à les supprimer en répondant au mail reçu ou par le formulaire de retours. Tu peux aussi adresser une réclamation à la CNIL (cnil.fr).</p></details>
+      <details><summary>Cookies</summary><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Les polices de caractères sont chargées depuis Google Fonts. Le choix du thème clair ou sombre est gardé dans ton navigateur (stockage local, jamais transmis).</p></details>
+      <details><summary>Propriété intellectuelle</summary><p>Le plugin BIMtoolbox, ses icônes et ce site sont la propriété de l'équipe BIMtoolbox. Toute reproduction, modification ou redistribution sans accord est interdite ; le code de licence est personnel.</p></details>
+      <details><summary>Responsabilité</summary><p>Le plugin est fourni en l'état. Les résultats des calculs et des contrôles (débits, pertes de charge, dimensionnements, anomalies…) sont une aide : ils doivent être vérifiés par l'utilisateur avant tout usage sur un projet. L'équipe BIMtoolbox ne peut être tenue responsable des conséquences de leur utilisation.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#accueil"><img src="images/logo/logo_icone.svg" alt="" width="22" height="27"><span>BIM<b>toolbox</b></span></a>
+    <p>BIMtoolbox · add-in Revit développé par l'équipe BIMtoolbox · <a href="#mentions">Mentions légales et confidentialité</a></p>
+    <p>Version actuelle : add-in <span data-version>1.0.50</span></p>
+  </div>
+</footer>
+
+<div class="rtip" id="rtip" role="tooltip" hidden></div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetT">
+  <div class="sheet-in">
+    <button class="icon-btn sheet-x" type="button" id="sheetX" aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="sheet-head">
+      <span class="sheet-ic"><img id="sheetImg" src="" alt="" width="48" height="48"></span>
+      <div><p class="sheet-pn" id="sheetPn"></p><h2 id="sheetT"></h2></div>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+    <div id="sheetFlow"></div>
+    <h3 class="sheet-h">Dans le même panneau</h3>
+    <div class="sheet-rel" id="sheetRel"></div>
+  </div>
+</dialog>
+</body>
+</html>

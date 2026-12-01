@@ -1,0 +1,504 @@
+{
+  "version_addin": "1.0.50",
+  "liens": {
+    "demande_acces": "https://docs.google.com/forms/d/e/1FAIpQLSfUz_vbcBfHArcTWdB1bV-A00xOFPl1QZ-SJQYSoZw1oPMnQQ/viewform",
+    "retours": "https://docs.google.com/forms/d/e/1FAIpQLScVJUeppuoPlEUZLH27eBToE8gX9fkNJV00duHVteg3o9OYRQ/viewform"
+  },
+  "panneaux": [
+    {
+      "nom": "Mes outils",
+      "ordre": 1,
+      "couleur": "#9CC3E6",
+      "description": "Le quotidien de la production : feuilles, vues, impression, étiquetage, audits et petites modifications de modèle."
+    },
+    {
+      "nom": "CVC-PLB",
+      "ordre": 2,
+      "couleur": "#A9DDBB",
+      "description": "Calcul, dimensionnement et contrôle des réseaux d'air, d'eau et d'évacuation, jusqu'aux notes de calcul."
+    },
+    {
+      "nom": "Gestion maquette",
+      "ordre": 3,
+      "couleur": "#F8CF96",
+      "description": "Charte projet, sous-projets, paramètres de lot et nettoyage : une maquette propre et conforme."
+    },
+    {
+      "nom": "Synthèse MEP",
+      "ordre": 4,
+      "couleur": "#CDBDEB",
+      "description": "Clash, réservations, reprise de la synthèse et outils de coordination entre les lots."
+    }
+  ],
+  "boutons": [
+    {
+      "id": "Imprimer",
+      "nom": "Imprimer",
+      "panneau": "Mes outils",
+      "icone": "images/icones/imprimer.png",
+      "description": "Imprime les feuilles en PDF et / ou DWG, au format de leur cartouche, nommées en colonnes d'après leurs paramètres (Affaire | Phase | Émetteur | Lot | … | Indice). Profils enregistrés."
+    },
+    {
+      "id": "CreerFeuilles",
+      "nom": "Créer feuilles",
+      "panneau": "Mes outils",
+      "icone": "images/icones/creer_feuilles.png",
+      "description": "Crée des feuilles depuis un CSV ou un Excel (.xlsx) : colonnes détectées, numéros déjà utilisés décochés, cartouche mémorisé ; place les vues si on le demande."
+    },
+    {
+      "id": "PlacerVues",
+      "nom": "Placer vues",
+      "panneau": "Mes outils",
+      "icone": "images/icones/placer_vues.png",
+      "description": "Place les vues pas encore posées, filtrées par dossier d'arborescence : une feuille par vue (la plus proche par le nom, modifiable) ou toutes sur une même feuille, rangées en grille."
+    },
+    {
+      "id": "DupliquerVues",
+      "nom": "Dupliquer vues",
+      "panneau": "Mes outils",
+      "icone": "images/icones/dupliquer_vues.png",
+      "description": "Duplique les vues cochées en série (simple, avec détails ou dépendante, N copies), avec nommage (rechercher / remplacer, préfixe, suffixe), gabarit et dossier ; copie aussi un plan sur d'autres niveaux."
+    },
+    {
+      "id": "AuditBim",
+      "nom": "Audit BIM",
+      "panneau": "Mes outils",
+      "icone": "images/icones/audit.png",
+      "description": "Visa de la maquette en 5 cycles notés (+ règles IDS de la charte projet), rapport Excel au même format, corrections sûres. (L'audit MEP des réseaux est un bouton distinct, dans le panneau CVC-PLB.)"
+    },
+    {
+      "id": "Avertissements",
+      "nom": "Avertissements",
+      "panneau": "Mes outils",
+      "icone": "images/icones/avertissements.png",
+      "description": "Bilan des avertissements Revit regroupés par sorte ; sélection des éléments et corrections automatiques sûres."
+    },
+    {
+      "id": "Synthese",
+      "nom": "Marquage synthèse",
+      "panneau": "Mes outils",
+      "icone": "images/icones/synthese.png",
+      "description": "Statut de synthèse (SYN_STATUT) des éléments sélectionnés, ou recherche des éléments par statut."
+    },
+    {
+      "id": "Nettoyage",
+      "nom": "Nettoyage",
+      "panneau": "Mes outils",
+      "icone": "images/icones/nettoyage.png",
+      "description": "Nettoyage de l'arborescence : feuilles vides, vues de niveau, gabarits et filtres de vue inutilisés, listés à cocher, confirmation avant suppression."
+    },
+    {
+      "id": "PoidsFamilles",
+      "nom": "Poids des familles",
+      "panneau": "Mes outils",
+      "icone": "images/icones/poids_familles.png",
+      "description": "Ce qui alourdit la maquette, famille par famille : poids réel du fichier de chaque famille, géométrie affichée (faces × occurrences), DWG importés dans les familles, familles in situ, familles et types inutilisés. Recommandation par famille, rapport HTML / Excel, double-clic pour sélectionner les occurrences, purge après confirmation."
+    },
+    {
+      "id": "EtiquetageAuto",
+      "nom": "Étiquetage auto",
+      "panneau": "Mes outils",
+      "icone": "images/icones/etiquetage_auto.png",
+      "description": "Étiquette la vue active (ou la sélection) comme un plan d'exécution : texte horizontal collé au réseau, sinon écarté avec un repère en L ; jamais sur une autre étiquette. Une étiquette par file de tronçons, montées / descentes."
+    },
+    {
+      "id": "CopierEtiquettes",
+      "nom": "Copier étiquettes",
+      "panneau": "Mes outils",
+      "icone": "images/icones/copier_etiquettes.png",
+      "description": "Mémorise les étiquettes sélectionnées (ou celles de la vue) pour les reposer dans une autre vue."
+    },
+    {
+      "id": "CollerEtiquettes",
+      "nom": "Coller étiquettes",
+      "panneau": "Mes outils",
+      "icone": "images/icones/coller_etiquettes.png",
+      "description": "Recrée les étiquettes copiées dans la vue active ou les vues sélectionnées : même hôte au même niveau, sinon hôte équivalent (même catégorie, même type, même position en plan)."
+    },
+    {
+      "id": "EtiquettesEchelle",
+      "nom": "Étiquettes à l'échelle",
+      "panneau": "Mes outils",
+      "icone": "images/icones/etiquettes_echelle.png",
+      "description": "Met les étiquettes de chaque vue dans la variante de famille de son échelle (« … 50eme » au 1/50) ; variante absente : associée à une famille existante ou générée (textes agrandis)."
+    },
+    {
+      "id": "Etirer",
+      "nom": "Étirer",
+      "panneau": "Mes outils",
+      "icone": "images/icones/etirer.png",
+      "description": "Rallonge ou raccourcit les tronçons par leur extrémité libre."
+    },
+    {
+      "id": "Parallele",
+      "nom": "Parallèle",
+      "panneau": "Mes outils",
+      "icone": "images/icones/parallele.png",
+      "description": "Aligne des éléments sur une référence (y compris dans un lien) : rotation la plus petite."
+    },
+    {
+      "id": "ChangerFamille",
+      "nom": "Changer de famille",
+      "panneau": "Mes outils",
+      "icone": "images/icones/changer_famille.png",
+      "description": "Remplace la famille des éléments sélectionnés, type choisi ligne par ligne."
+    },
+    {
+      "id": "ChangerType",
+      "nom": "Changer de type de réseau",
+      "panneau": "Mes outils",
+      "icone": "images/icones/changer_type.png",
+      "description": "Change le type des gaines / canalisations (sélection ou réseau connecté), raccords reposés si on le demande."
+    },
+    {
+      "id": "GestionParametres",
+      "nom": "Gestion des paramètres",
+      "panneau": "Mes outils",
+      "icone": "images/icones/gestion_parametres.png",
+      "description": "Projet : inventaire, création et liaison de paramètres partagés (occurrence / type, catégories), remplissage, export / import des valeurs (CSV / Excel). Dans une famille : paramètres de la famille (ajouter, renommer, supprimer, formule, valeur du type courant)."
+    },
+    {
+      "id": "GestionGabarits",
+      "nom": "Gabarits de vues",
+      "panneau": "Mes outils",
+      "icone": "images/icones/gestion_parametres.png",
+      "description": "Gabarits de vues : inventaire (usage, propriétés incluses), application d'un gabarit à des vues, détachement, suppression des gabarits inutilisés, renommage, export."
+    },
+    {
+      "id": "Nomenclatures",
+      "nom": "Nomenclatures ↔ Excel",
+      "panneau": "Mes outils",
+      "icone": "images/icones/nomenclatures.png",
+      "description": "Exporte des nomenclatures (colonnes au choix, champs masqués compris) puis réimporte les valeurs modifiées."
+    },
+    {
+      "id": "BonNiveau",
+      "nom": "Bon niveau",
+      "panneau": "Mes outils",
+      "icone": "images/icones/bon_niveau.png",
+      "description": "Rattache chaque élément au niveau coché le plus haut situé sous lui, sans le déplacer (position contrôlée)."
+    },
+    {
+      "id": "ControleMaquette",
+      "nom": "Contrôle maquette",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/controle_maquette.png",
+      "description": "Contrôle de réseau (sélection ou types de système) : continuité, sauts de section sans réduction, sens de flux, cohérence de système, vitesses, débits nuls, eau glacée sans calorifuge. Éléments en défaut sélectionnés."
+    },
+    {
+      "id": "AuditMep",
+      "nom": "Audit MEP",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/audit.png",
+      "description": "29 contrôles des réseaux CVC / plomberie classés BLOQUANT / MAJEUR / MINEUR, priorités et seuils réglables ; fenêtre des anomalies : sélectionner, isoler, exporter en CSV, corrections sûres. Rapport HTML."
+    },
+    {
+      "id": "InspecteurSysteme",
+      "nom": "Inspecteur de système",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/inspecteur_systeme.png",
+      "description": "Choisissez un type de système (air ou eau) : tout son réseau s'affiche en 3D avec ses anomalies en couleur (rouge bloquant, orange majeur, jaune mineur), issues des contrôles de l'Audit MEP et, pour l'air, de ce qui fausse le bilan (réseau coupé, bouches non préréglées, écart débit en tête…). Flèches du sens du flux tous les 50 cm. Au survol d'une gaine : étiquette volante (débit Revit, cumul des bouches en aval, écart, vitesse, dimension, anomalies) ; au clic : fiche dans l'encadré Propriétés, surbrillance et sélection dans Revit. Bilan aéraulique par système, équilibre des CTA et cumul des débits ; bouches regroupées par local (espaces ou pièces, y compris d'une maquette liée) et comparaison avec votre tableur de débits (Excel / CSV) local par local : conforme, écart, absent. Exports Excel et HTML."
+    },
+    {
+      "id": "EspacesDepuisPieces",
+      "nom": "Espaces depuis les pièces",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/espaces_pieces.png",
+      "description": "Recrée les espaces MEP à partir des pièces (de la maquette ou d'une maquette architecte liée) : même endroit, niveau à la même altitude, même numéro, même nom, même hauteur. Gaines techniques, shunts, trémies, vides et petites pièces décochés d'office ; pièces ayant déjà un espace ignorées. Options : supprimer les espaces de gaines techniques existants, activer la délimitation de pièce du lien."
+    },
+    {
+      "id": "Calcul",
+      "nom": "Calcul",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/calcul.png",
+      "description": "Depuis la sélection (équipement, gaine / canalisation ou tronçon) : réseau aval, débits des terminaux cumulés, sections hors critères (propositions), pertes de charge du chemin le plus défavorisé, note NC04 / NC05."
+    },
+    {
+      "id": "BilanAeraulique",
+      "nom": "Bilan aéraulique",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/bilan_aeraulique.png",
+      "description": "Par CTA, type de système ou tronçon : débit des bouches, débit en tête, équilibre soufflage / reprise, et ce qui fausse le cumul (réseau coupé, bouches non préréglées…). Coloration de la vue, export Excel."
+    },
+    {
+      "id": "SectionOptimale",
+      "nom": "Section optimale",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/section_optimale.png",
+      "description": "Plus petite section normalisée du projet respectant vitesse maxi et perte de charge ; trop petites cochées, surdimensionnées non cochées, avant application."
+    },
+    {
+      "id": "PdcAeraulique",
+      "nom": "PdC aéraulique",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/pdc_air.png",
+      "description": "Pertes de charge aérauliques -> note NC04 : tronçon le plus défavorisé depuis la CTA, ou tronçon sélectionné (gaines, raccords, bouches sélectionnés). Détail élément par élément, note Excel."
+    },
+    {
+      "id": "PdcHydraulique",
+      "nom": "PdC hydraulique",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/pdc_eau.png",
+      "description": "Pertes de charge hydrauliques -> note NC05 : circuit le plus défavorisé depuis la production / la pompe, ou tronçon sélectionné ; retour ajouté au choix (HMT aller + retour)."
+    },
+    {
+      "id": "DimGaines",
+      "nom": "Dim. gaines",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/dim_gaines.png",
+      "description": "Dimensionne les gaines par équifriction (J cible, v max) : propositions à cocher avant écriture ; tailles verrouillées jamais modifiées."
+    },
+    {
+      "id": "DimTuyaux",
+      "nom": "Dim. tuyaux",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/dim_tuyaux.png",
+      "description": "Dimensionne les tuyaux : plus petit DN du segment respectant J max et v max par DN ; propositions à cocher avant écriture."
+    },
+    {
+      "id": "Evacuations",
+      "nom": "Évacuations",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/evacuations.png",
+      "description": "Évacuations (NC11) : boîtes d'attente PLB_Attente_Evacuation (famille créée et posée si absente) ; depuis le tuyau de sortie, EU / EV (Q = K √ΣDU, h/d, pente, chutes), ventilation primaire (non-réduction) ou EP (Q = S × I) ; revue des diamètres proposés puis redimensionnement + données, données seules (PLB_DU_Cumule, PLB_Q_Probable, Commentaires) ou note NC11."
+    },
+    {
+      "id": "DebitsSanitaires",
+      "nom": "Débits sanitaires",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/debits_sanitaires.png",
+      "description": "Comme Évacuations : débits de base des attentes (robinets EF / EC, appareils) proposés d'après le code du type, modifiables en Excel (import qui crée les types) ; calcul depuis le point d'alimentation (y = 0,8 / √(x − 1)), DN proposés, redimensionnement avec réductions, résultats sur les tuyaux, note Excel."
+    },
+    {
+      "id": "Calorifuge",
+      "nom": "Calorifuge",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/calorifuge.png",
+      "description": "Pose ou met à jour le calorifuge des tuyauteries selon les règles de la configuration (épaisseur par système et DN)."
+    },
+    {
+      "id": "Synoptique",
+      "nom": "Synoptique",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/synoptique.png",
+      "description": "Schéma de principe 2D par locaux (une rangée par niveau), CTA, gaines techniques et accessoires, dans une vue de dessin."
+    },
+    {
+      "id": "Legende",
+      "nom": "Légende",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/legende.png",
+      "description": "Légende des réseaux façon plans d'exécution, uniquement pour les types de système choisis, à leurs couleurs."
+    },
+    {
+      "id": "SchemaPdf",
+      "nom": "Schéma PDF",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/schema_pdf.png",
+      "description": "Redessine une page de PDF vectoriel dans une vue de dessin : réseaux en lignes continues, symboles en groupes, textes. Lecture par le Python du poste (pip install pymupdf)."
+    },
+    {
+      "id": "ColorerCvc",
+      "nom": "Colorer annot. CVC",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/colorer_cvc.png",
+      "description": "Colore étiquettes et cotes d'élévation CVC de la couleur du type de système (vue active ou vues sélectionnées). Maj+clic : retirer."
+    },
+    {
+      "id": "ColorerPlb",
+      "nom": "Colorer annot. PLB",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/colorer_plb.png",
+      "description": "Colore étiquettes et cotes d'élévation de plomberie de la couleur du type de système. Maj+clic : retirer."
+    },
+    {
+      "id": "NomSysteme",
+      "nom": "Nom système",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/nom_systeme.png",
+      "description": "Renomme les systèmes des éléments sélectionnés : nom libre ou modèle {n} / {nom}, contrôle des noms déjà pris."
+    },
+    {
+      "id": "ParametresCvc",
+      "nom": "Paramètres",
+      "panneau": "CVC-PLB",
+      "icone": "images/icones/parametres_cvc.png",
+      "description": "Ouvre la configuration utilisateur CVC-PLB (partagée avec le plug-in pyRevit)."
+    },
+    {
+      "id": "RangerSousProjets",
+      "nom": "Ranger sous-projets",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/ranger_sous_projets.png",
+      "description": "Range chaque élément dans le bon sous-projet : par son type de système, sinon par son entourage (réseau raccordé, même système, hôte, voisinage). Revue par famille avant déplacement. Maj+clic : oublier les règles par catégorie."
+    },
+    {
+      "id": "CharteProjet",
+      "nom": "Charte projet",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/charte_projet.png",
+      "description": "Charte de la maquette (sous-projets, paramètre de lot, audit BIM) et contrôle des sous-projets ; autre charte, assistant de création."
+    },
+    {
+      "id": "IsolationsSurHote",
+      "nom": "Isolations sur hôte",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/isolations.png",
+      "description": "Met chaque isolation et revêtement dans le sous-projet de son hôte et recopie le paramètre de lot de la charte."
+    },
+    {
+      "id": "ParametreLot",
+      "nom": "Paramètre de lot",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/parametre_lot.png",
+      "description": "Renseigne le paramètre de lot de la charte (ICE : SYN_LOT) d'après la famille de réseau de chaque élément."
+    },
+    {
+      "id": "CodesDepuisExcel",
+      "nom": "Paramètres depuis Excel",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/codes_excel.png",
+      "description": "Remplit un ou plusieurs paramètres (code client, IfcExportAs, Type BIM6D, code Uniformat, CODE LOGIS…) d'après le tableur du client : rôle des colonnes à confirmer, correspondance par catégorie, famille, type et système (EF, ECS, EU, CTA, VMC…), revue avant écriture ; signale les types sans ligne et les paramètres demandés absents (créés vides en option, pour le DOE)."
+    },
+    {
+      "id": "SousProjetsDepuis",
+      "nom": "Sous-projets depuis maquette",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/sous_projets_depuis.png",
+      "description": "Recrée dans la maquette active les sous-projets d'un autre fichier .rvt (ouvert en arrière-plan, détaché, puis refermé) : les absents sont cochés, les existants ne sont pas touchés."
+    },
+    {
+      "id": "RevisionsDepuis",
+      "nom": "Révisions depuis maquette",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/revisions_depuis.png",
+      "description": "Recrée les révisions d'un autre fichier .rvt absentes de la maquette active (même description et même date = déjà présente) : date, description, émis par / pour, séquence de numérotation (créée si elle manque)."
+    },
+    {
+      "id": "NettoyageMaquette",
+      "nom": "Nettoyage maquette",
+      "panneau": "Gestion maquette",
+      "icone": "images/icones/nettoyage_maquette.png",
+      "description": "Nettoyage en tableaux à cocher, avec confirmation : vider des sous-projets (et les supprimer), gabarits de vue (non utilisés cochés, vues qui les utilisent), matériaux non utilisés (liste de purge Revit), plans de référence (sans nom ni élément hébergé cochés)."
+    },
+    {
+      "id": "ModeliserDepuisPlan",
+      "nom": "Modéliser depuis plan (Claude)",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/modeliser_plan.png",
+      "description": "Son utilisation requiert Claude (Claude Code avec le MCP Revit et le skill de modélisation CVC zone par zone) pour un résultat fiable ; seul, le bouton donne une base de travail à contrôler (PDF vectoriels uniquement). Modélise gaines et canalisations depuis un plan PDF vectoriel (lu directement, rien à installer) ou son JSON : un réglage par réseau, calage sur l'image ou un point, raccords posés."
+    },
+    {
+      "id": "DetectionClash",
+      "nom": "Détection clash",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/clash.png",
+      "description": "Comme Navisworks : jeux de sélection (modèles + catégories : Gaines, Cana, liens élec/str…), puis tests sélection A contre sélection B, lancés sur le projet ou un niveau. Vue 3D recadrée par conflit, plan à bulles et 3D par niveau, gabarits « Clash_3D » / « Clash_Plan » (couleurs par catégorie modifiables), A en rouge / B en vert. Relancer met à jour les mêmes vues. Rapport HTML, Excel ou CSV."
+    },
+    {
+      "id": "SuiviClash",
+      "nom": "Suivi clash",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/suivi_clash.png",
+      "description": "Panneau de suivi des conflits en direct : compteurs par test, avancement, courbe ; un conflit passe « Résolu » dès que ses éléments ne se touchent plus. « Mettre à jour la maquette » retire repères, bulles et filtres des conflits résolus. Double-clic : visionneuse 3D du conflit (rien n'est créé dans la maquette), éléments sélectionnés dans Revit."
+    },
+    {
+      "id": "RepriseSynthese",
+      "nom": "Reprise de synthèse",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/suivi_clash.png",
+      "description": "Importe les corrections faites dans une maquette de synthèse liée (dévoiements, altimétries, tailles) : écarts détectés automatiquement (maquette issue d'une copie) ou éléments choisis dans le lien, revue par zone, remplacement des éléments d'origine, raccordement au réseau conservé, sous-projet / lot / niveau / isolation repris, SYN_STATUT « Reprise synthèse importée » et SYN_REPRISE (source, date, écart)."
+    },
+    {
+      "id": "SyntheseTerminaux",
+      "nom": "Synthèse terminaux",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/synthese_terminaux.png",
+      "description": "Reprend la position des terminaux (bouches, diffuseurs, appareils sanitaires, sprinklers…) calée dans la maquette de synthèse liée : déplacement, altimétrie, rotation et type, sur tout le projet ou un niveau. Le terminal d'origine est déplacé (il garde paramètres, étiquettes et réseau). Revue avec comparaison 3D avant / après, exports Excel et HTML."
+    },
+    {
+      "id": "VisionneusePlan",
+      "nom": "Visionneuse plan",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/visionneuse_plan.png",
+      "description": "Affiche un plan PDF ou DWG dans une fenêtre à côté de Revit, sans l'importer dans la maquette. Calage en 2 points (un point du plan, le même point dans la vue Revit), puis un clic dans le plan cadre la vue Revit au même endroit ; « Situer la vue Revit » montre la zone affichée dans Revit sur le plan. Pour les reprises de synthèse."
+    },
+    {
+      "id": "SuiviSynthese",
+      "nom": "Suivi synthèse",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/suivi_synthese.png",
+      "description": "Panneau de suivi des corrections de la maquette de synthèse liée (réseaux et terminaux), comme le suivi des conflits : analyse sur le projet ou un niveau, statuts (À reprendre, En cours, Reprise, Ignorée, Résolue), compteurs et avancement, reprise des corrections sélectionnées. Double-clic : vue en plan 2D et vue 3D, avant (orange) / après (vert). Exports Excel et HTML."
+    },
+    {
+      "id": "Reservations",
+      "nom": "Réservations",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/reservations.png",
+      "description": "Réservations aux traversées des réseaux dans les éléments STRUCTURAUX seulement (voiles, murs porteurs, dalles, poutres, poteaux), de la maquette choisie (souvent la maquette structure liée) : pas de réservation dans les cloisons ni les doublages (types à valider). Familles du projet au choix : réservation de voile et de dalle, rectangulaire et circulaire, et famille d'étiquette. Dimensions = réseau + isolation + jeu, arrondies, traversées voisines regroupées ; altitudes bas / axe / haut en NGF (coordonnées partagées). Rapport et Excel."
+    },
+    {
+      "id": "RenduLocal",
+      "nom": "Rendu local",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/rendu_local.png",
+      "description": "Vue 3D de présentation d'un local (local technique, chaufferie, CTA…) : zone de coupe sur la pièce (maquette ou lien) ou une zone dessinée, dalle du dessus retirée, style réaliste, silhouettes, fond dégradé, réseaux colorés par système, 1 ou 4 angles, export PNG. Visite animée en vidéo AVI (3 à 120 s) : réaliste (tour en plongée, matériaux de rendu) ou intérieure (réseaux colorés)."
+    },
+    {
+      "id": "ZoomSelection",
+      "nom": "Zoom sélection",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/zoom_selection.png",
+      "description": "Cadre la vue active sur les éléments sélectionnés (y compris un élément de maquette liée choisi avec Tab)."
+    },
+    {
+      "id": "SynchroVues",
+      "nom": "Synchro vues",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/meme_point_niveau.png",
+      "description": "Active la synchro des vues : en passant d'une vue en plan à une autre (autre niveau), la nouvelle vue se cale sur la même zone (X, Y) et le même zoom, pour rester entre les mêmes files. Un clic pour activer, un clic pour désactiver."
+    },
+    {
+      "id": "AiAsNgf",
+      "nom": "Ai / As NGF",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/ai_as_ngf.png",
+      "description": "Renseigne Ai.NGF et As.NGF des réseaux : élévation du niveau + arase inférieure / supérieure ∓ isolation."
+    },
+    {
+      "id": "ReseauVertical",
+      "nom": "Réseau vertical",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/reseau_vertical.png",
+      "description": "Coche « Reseau.Vertical » (ou « Is Vertical ») des réseaux verticaux, avec une tolérance d'inclinaison."
+    },
+    {
+      "id": "BrancheTeVerticale",
+      "nom": "Branche de Té verticale",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/branche_te.png",
+      "description": "Transforme la branche horizontale d'un Té en piquage par le dessous (ou le dessus) du décalage choisi."
+    },
+    {
+      "id": "AuditGabarit",
+      "nom": "Audit gabarit",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/audit_gabarit.png",
+      "description": "Exporte l'inventaire complet du document (familles, types MEP, systèmes, filtres, gabarits, paramètres, styles) en JSON."
+    },
+    {
+      "id": "CopierDepuisGabarit",
+      "nom": "Copier depuis gabarit",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/copier_gabarit.png",
+      "description": "Copie dans le document actif des éléments d'un autre gabarit ouvert (types, segments, familles, filtres, gabarits de vue…)."
+    },
+    {
+      "id": "GestionFamilles",
+      "nom": "Gestion des familles",
+      "panneau": "Synthèse MEP",
+      "icone": "images/icones/gestion_familles.png",
+      "description": "Familles et types en un tableau : renommage en série (convention trigramme, rechercher / remplacer, casse) et suppression."
+    }
+  ]
+}
